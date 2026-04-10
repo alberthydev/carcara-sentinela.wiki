@@ -2,7 +2,7 @@
 
 
 ## Gerenciamento e Controle
-* [Reuniões](Reuniões)
+* [Reuniões](Sem Link)
 * [Processo de Desenvolvimento](Sem Link)
 * [Ambiente de Desenvolvimento](Sem Link)
 * [Manual de Integração com Facebook](Sem Link)
