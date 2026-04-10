@@ -15,3 +15,9 @@
 
 * Gerado o artefato com desenhos e rabiscos levantados no brainstorming
 https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit?usp=sharing
+
+
+##Processo principal 1
+* Cadastro de usuários:
+- Visitante
+  - CPF como indentificador;
