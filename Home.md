@@ -9,7 +9,7 @@
 * [Relatório Final do Projeto](Sem Link)
 
 ## Elicitação de Requisitos
-* [Brainstorm](Sem Link)
+* [Brainstorm](Brainstorming)
 * [Template para User Story Cards](Sem Link)
 * [User Story Cards](Sem Link)
 * [Planilha de Rastreabilidade de Produtos](Sem Link)
