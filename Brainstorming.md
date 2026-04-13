@@ -21,3 +21,12 @@ https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/
 * Cadastro de usuários:
 - Visitante
   - CPF como indentificador;
+  - Nome;
+  - Foto;
+  - Documento com foto;
+  - Carros (quer adicionar?):
+    - Placa;
+    - Modelo;
+    - Cor;
+- Servidor/Aluno:
+
