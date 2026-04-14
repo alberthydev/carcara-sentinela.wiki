@@ -17,7 +17,7 @@
 https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit?usp=sharing
 
 
-##Processo principal 1 - Interface de interação com usuários
+## Processo principal 1 - Interface de interação com usuários
 * Cadastro de usuários:
 - Visitante
   - CPF como indentificador;
@@ -50,7 +50,7 @@ Pode cadastrar carro (*interessante impor limite aqui*), atualizar ou excluir.
   - Opção de perfil - exibir informações e atualizar dados.
 
 
-##Processo principal 1 - Interface de interação com usuários
+## Processo principal 1 - Interface de interação com usuários
 * O cadastro inicial no sistema exige a definição do tipo de usuário, utilizando o CPF como identificador para Visitantes e o número de Matrícula para Servidores ou Alunos.
 
 * Para completar o registro, independente do perfil, o usuário deve fornecer seu nome, uma foto pessoal e anexar um documento oficial com foto.
