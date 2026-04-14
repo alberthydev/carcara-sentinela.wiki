@@ -52,6 +52,7 @@ Pode cadastrar carro (*interessante impor limite aqui*), atualizar ou excluir.
 
 ##Processo principal 1 - Interface de interação com usuários
 * O cadastro inicial no sistema exige a definição do tipo de usuário, utilizando o CPF como identificador para Visitantes e o número de Matrícula para Servidores ou Alunos.
+
 * Para completar o registro, independente do perfil, o usuário deve fornecer seu nome, uma foto pessoal e anexar um documento oficial com foto.
 * Durante o primeiro acesso ou na área logada, o usuário tem a opção de adicionar seus veículos, sendo obrigatório informar a placa, o modelo e a cor do carro.
 * Após o login, o Visitante visualiza uma opção exclusiva para agendar uma visita (válida por uma diária), onde precisa apenas selecionar a data desejada e escolher um dos carros previamente vinculados à sua conta.
@@ -71,6 +72,7 @@ Pode cadastrar carro (*interessante impor limite aqui*), atualizar ou excluir.
 
 ##Processo principal 2 - Acesso Veicular
 * Quando um veículo se aproxima da entrada, as câmeras LPR realizam a leitura automática do automóvel.
+
 * Esse pacote de dados é enviado para análise e cruzado com o banco de dados do sistema, utilizando uma lógica de Whitelist para verificar a existência de um cadastro prévio.
 * Caso o veículo seja identificado na base de dados, a interface do segurança exibe o perfil do usuário e as informações do carro, permitindo que ele faça apenas uma rápida validação visual (humana) para liberar o acesso.
 * Se o veículo não for reconhecido, o sistema detecta a situação e redireciona automaticamente o painel do segurança para um formulário de cadastro simplificado de visitante.
