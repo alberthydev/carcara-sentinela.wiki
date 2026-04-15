@@ -60,7 +60,7 @@ Pode cadastrar carro (*interessante impor limite aqui*), atualizar ou excluir.
 * O sistema conta com uma área de "Perfil" acessível logo após o login, permitindo que qualquer usuário visualize suas informações pessoais e faça a atualização dos seus dados cadastrais.
 
 
-##Processo principal 2 - Acesso Veicular
+## Processo principal 2 - Acesso Veicular
 * Com a chegada de um veículo:
   - As câmeras LPR leem o veículo;
   - São extraídos dados como: Horário. placa e cor para formato JSON;
@@ -70,7 +70,7 @@ Pode cadastrar carro (*interessante impor limite aqui*), atualizar ou excluir.
   - Se o veículo não for encontrado:
     - Cadastro simplificado (pode ser automatizado na rotina, exemplo: "carro não encontrado, redirecionando para registro simplificado", assim o sistema reutiliza as informações já recebidas pelas câmeras LPR para preencher os campos de horário, placa e cor, faltando somente o nome e documento do motorista - responsabilidade do segurança.)
 
-##Processo principal 2 - Acesso Veicular
+## Processo principal 2 - Acesso Veicular
 * Quando um veículo se aproxima da entrada, as câmeras LPR realizam a leitura automática do automóvel.
 
 * Esse pacote de dados é enviado para análise e cruzado com o banco de dados do sistema, utilizando uma lógica de Whitelist para verificar a existência de um cadastro prévio.
