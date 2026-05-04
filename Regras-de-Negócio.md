@@ -14,7 +14,7 @@ As leis que regem como o sistema opera e toma decisões.
 * RN06 - Correção de Identidade: O sistema deve permitir o reset da validação (botão Voltar) caso o usuário tenha digitado dados incorretos, voltando ao estado inicial de consulta.
 
 * RN07 - Escopo de Funcionalidade por Perfil:
-    - Visitantes: Agendam visitas e gerenciam dados pessoais.
+    - Visitantes: Agendam visitas e gerenciam dados pessoais e veículos.
     - Alunos/Servidores: Gerenciam seus veículos vinculados ao acesso ao campus.
     - Admin: Gerencia usuários, guardas, escalas e relatórios globais.
 
