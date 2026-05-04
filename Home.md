@@ -5,8 +5,6 @@
 
 ## Elicitação de Requisitos
 * [Brainstorm](Brainstorming)
-* [Template para User Story Cards](Sem Link)
-* [User Story Cards](Sem Link)
 
 ## Análise de Requisitos
 * [Lista de Requisitos](Sem Link)
