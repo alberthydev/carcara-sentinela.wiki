@@ -4,8 +4,7 @@
 ## Gerenciamento e Controle
 * [Reuniões](Sem Link)
 * [Processo de Desenvolvimento](Sem Link)
-* [Ambiente de Desenvolvimento](Sem Link)
-* [Manual de Integração com Facebook](Sem Link)
+* [Identidade Visual](Identidade Visual)
 * [Relatório Final do Projeto](Sem Link)
 
 ## Elicitação de Requisitos
