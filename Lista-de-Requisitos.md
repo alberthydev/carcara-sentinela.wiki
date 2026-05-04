@@ -1,5 +1,3 @@
-# Análise de Requisitos
-
 ## Requisitos Funcionais (RF)
 Descrições das ações que o sistema deve realizar
 
