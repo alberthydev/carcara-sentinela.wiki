@@ -9,7 +9,7 @@
 * [User Story Cards](Sem Link)
 
 ## Análise de Requisitos
-* [Lista de Requisitos Funcionais](Sem Link)
+* [Lista de Requisitos](Sem Link)
 * [Protótipos de tela](Sem Link)
 * [Issues](https://github.com/alberthydev/carcara-sentinela/issues)
 
