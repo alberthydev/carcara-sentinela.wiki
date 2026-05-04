@@ -15,7 +15,7 @@ A identidade visual do Carcará Sentinela segue a filosofia de design Apple, com
 #### Cores de Superfície
 | Elemento | Cor | Uso |
 |---|---|---|
-| Parchment (Secondary/Muted) | `#F0F0F0` | Cards, tiles, superfícies secundárias |
+| Parchment (Secondary/Muted) | `#f0f0f0` | Cards, tiles, superfícies secundárias |
 | Pearl (Input Background) | `#fafafc` | Campos de entrada, inputs |
 | Switch Background | `#d2d2d7` | Componentes de toggle, switches |
 
