@@ -6,8 +6,9 @@
 ## Elicitação de Requisitos
 * [Brainstorm](Brainstorming)
 
-## Análise de Requisitos
-* [Lista de Requisitos](Sem Link)
+## Análise de Requisitos e Regras
+* [Lista de Requisitos](Lista-de-Requisitos)
+* [Regras de Negócio]()
 * [Protótipos de tela](Sem Link)
 * [Issues](https://github.com/alberthydev/carcara-sentinela/issues)
 
