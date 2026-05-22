@@ -15,7 +15,7 @@ Descrições das ações que o sistema deve realizar
 
 * RF07 - Listagem de Usuários: O sistema deve possuir uma rota para listar todos os usuários cadastrados (utilizado no Dashboard/Home).
 
-* RF08 - Autenticação OAuth (SSO): O sistema deve permitir login via Microsoft (email institucional @estudante.ifc.edu.br), Google e Apple.
+* RF08 - Autenticação OAuth (SSO): O sistema deve permitir login via Google ou Apple.
 
 * RF09 - Agendamento de Visitas (Visitantes): O usuário visitante deve poder agendar uma entrada informando data, horário e motivo.
 
