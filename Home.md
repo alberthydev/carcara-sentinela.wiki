@@ -1,6 +1,4 @@
 ## Gerenciamento e Controle
-* [Processo de Desenvolvimento](Sem Link)
-* [Identidade Visual](Identidade-Visual)
 * [Relatório Final do Projeto](Sem Link)
 
 ## Elicitação de Requisitos
