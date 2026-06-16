@@ -16,4 +16,4 @@
 ## Implantação
 * [Aplicação em Produção](Sem Link)
 * [Guia de Implantação](Sem Link)
-* [Vídeo de demonstração de uso básico](Sem Link)
+* [Vídeos de demonstração de uso básico](Sem Link)
