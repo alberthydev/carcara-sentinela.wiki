@@ -5,6 +5,6 @@ A tabela abaixa mostra os papéis pensados para o controle de hierarquia de usu�
 | **Papel** | **Permissões Principais** |
 |-------|-----------------------|
 | Administrador | Gestão de guardas, escalas, auditoria de relatórios e controle total de usuários. |
-| Guarda | Visualização do dashboard de passagens em tempo real durante seu turno. |
+| Segurança| Visualização do dashboard de passagens em tempo real durante seu turno. |
 | Aluno/Servidor | Cadastro e gestão de veículos (PLACA, Modelo, Cor). |
-| Visitante | Cadastros de visitas com motivo e gestão de veículos (PLACA, Modelo, Cor). |
+| Visitante | Cadastros de visitas e de veículos (PLACA, Modelo, Cor). |
