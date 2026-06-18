@@ -1,25 +1,36 @@
 # Regras de Negócio (RN)
 As leis que regem como o sistema opera e toma decisões.
 
+## Autenticação e Gestão de Usuários
+
 * RN01 - Unicidade de Identificação: Não podem existir dois usuários cadastrados com o mesmo CPF no banco de dados do Carcará.
 
-* RN02 - Imutabilidade de Dados Validados: Uma vez que um Aluno ou Servidor é validado pelo sistema IFC, os campos de Nome e Sobrenome tornam-se somente leitura (disabled), impedindo alterações manuais.
+* RN02 - Imutabilidade de Dados Validados: Uma vez que um Aluno ou Servidor é validado pelo banco de dados do IFC, os campos de Nome e Sobrenome tornam-se somente leitura (disabled) no frontend, impedindo alterações manuais que descaracterizem o vínculo institucional.
 
-* RN03 - Fluxo de Validação Obrigatório: Alunos e Servidores só podem concluir o cadastro se a validação com o banco do IFC for bem-sucedida.
+* RN03 - Fluxo de Validação Obrigatório: Alunos e Servidores só podem concluir o cadastro se a validação inicial de matrícula/vínculo com o banco de dados simulado do IFC for bem-sucedida.
 
-* RN04 - Requisitos de Senha: A senha deve conter no mínimo 8 caracteres, incluindo letras maiúsculas, minúsculas, números e símbolos especiais.
+* RN04 - Requisitos de Complexidade de Senha: A senha cadastrada para autenticação direta deve conter no mínimo 8 caracteres, incluindo obrigatoriamente letras maiúsculas, minúsculas, números e símbolos especiais.
 
-* RN05 - Diferenciação de Perfis: Visitantes não passam pela validação de matrícula e CPF no sistema IFC, sendo liberados para preenchimento manual direto de todos os dados.
+* RN05 - Flexibilidade para Visitantes: Visitantes não passam pela validação de matrícula no sistema do IFC. O fluxo de cadastro deles é liberado para preenchimento manual direto de todos os dados pessoais e do veículo do agendamento.
 
-* RN06 - Correção de Identidade: O sistema deve permitir o reset da validação (botão Voltar) caso o usuário tenha digitado dados incorretos, voltando ao estado inicial de consulta.
+* RN06 - Resiliência no Cadastro: O sistema deve permitir o reset da validação (através de um botão "Voltar") caso o usuário tenha digitado dados incorretos de matrícula ou CPF, limpando o estado e retornando à tela inicial de consulta.
 
-* RN07 - Escopo de Funcionalidade por Perfil:
-    - Visitantes: Agendam visitas e gerenciam dados pessoais e veículos.
-    - Alunos/Servidores: Gerenciam seus veículos vinculados ao acesso ao campus.
-    - Admin: Gerencia usuários, guardas, escalas e relatórios globais.
+* RN07 - Validação de Domínio Institucional: O login ou vínculo via provedor OAuth 2.0 do Google deve ser restrito a e-mails institucionais legítimos do IFC para garantir a autenticidade automática do perfil acadêmico/funcional.
 
-* RN08 - Caráter Informativo: O sistema tem caráter de monitoramento e informação; nenhuma validação deve impedir fisicamente o acesso, apenas registrar a ocorrência.
+## Gestão de Portaria e Escalas (Guarita)
 
-* RN09 - Atribuição de Responsabilidade (Guarita): Toda passagem registrada deve ser automaticamente vinculada ao CPF do guarda que estiver em escala no horário da leitura da placa.
+* RN08 - Rastreabilidade de Plantão (Vínculo de Escala): Toda passagem de veículo registrada pelo motor LPR deve ser automaticamente vinculada ao ID/CPF do guarda que estiver com uma escala ativa e confirmada no sistema no exato horário da leitura da placa.
 
-* RN010 - Validação de Domínio: O login via OAuth institucional deve ser restrito ao domínio @estudante.ifc.edu.br para garantir que o usuário seja de fato um aluno ativo.
+* RN09 - Prevenção de Conflito de Horários: O sistema de administração não deve permitir a criação de escalas para um mesmo guarda que se sobreponham ou gerem interseção de horários (conflito de intervalos), garantindo a integridade dos relatórios de plantão.
+
+* RN10 - Caráter Informativo e de Triagem: O sistema atua com foco em monitoramento, auditoria e automação logística; falhas de correspondência de placas ou cadastros desatualizados geram alertas visuais reativos no painel do guarda, mas o sistema mantém logs de ocorrência para tratamento humano posterior.
+
+## Armazenamento, Motor LPR e Ciclo de Vagas (Novas & Ajustadas)
+
+* RN11 - Armazenamento de Frota por Subdocumento: Os veículos de Alunos e Servidores são armazenados como um array de subdocumentos dentro do próprio registro do usuário no MongoDB para otimizar o tempo de busca e resposta do motor LPR. Os dados de agendamento de Visitantes ficam em uma coleção isolada devido ao seu caráter temporário.
+
+* RN12 - Ciclo de Estados do Agendamento: O veículo de um visitante só pode circular pelo campus sob três estados estritos de ciclo de vida mapeados no banco: agendada (pré-acesso), em_andamento (veículo detectado na cancela de entrada e dentro do campus) e concluida (veículo detectado na cancela de saída e fora do campus).
+
+* RN13 - Reatividade na Contagem de Vagas: A contagem de vagas ocupadas e disponíveis no painel principal deve ser atualizada em tempo real via Server-Sent Events (SSE) ou eventos customizados (emit), utilizando o Aggregation Framework do MongoDB para recalcular o estado do campus a cada entrada ou saída confirmada pelo motor LPR.
+
+* RN14 - Consistência de Dados de Simulação: O módulo de simulação de tráfego de veículos (robô da câmera) deve obrigatoriamente atrelar modelos de veículos existentes apenas às suas respectivas marcas reais e fornecer fallbacks seguros contra campos indefinidos (undefined index), prevenindo falhas de quebra de interface no frontend.
