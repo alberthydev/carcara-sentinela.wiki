@@ -21,7 +21,7 @@ As leis que regem como o sistema opera e toma decisões.
 
 ## Gestão de Portaria e Escalas (Guarita)
 
-* RN09 - Rastreabilidade de Plantão (Vínculo de Escala): Toda passagem de veículo registrada pelo motor LPR deve ser automaticamente vinculada ao ID/CPF do guarda que estiver com uma escala ativa e confirmada no sistema no exato horário da leitura da placa.
+* RN09 - Rastreabilidade de Plantão (Vínculo de Escala): Toda passagem de veículo registrada pelo motor LPR deve ser automaticamente vinculada ao ID do guarda que estiver com uma escala ativa e confirmada no sistema no exato horário da leitura da placa.
 
 * RN10 - Prevenção de Conflito de Horários: O sistema de administração não deve permitir a criação de escalas para um mesmo guarda que se sobreponham ou gerem interseção de horários (conflito de intervalos), garantindo a integridade dos relatórios de plantão.
 
