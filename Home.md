@@ -14,6 +14,5 @@
 * [Commits](https://github.com/alberthydev/carcara-sentinela/commits/main/)
 
 ## Implantação
-* [Aplicação em Produção](Sem Link)
 * [Guia de Implantação](Sem Link)
 * [Vídeos de demonstração de uso básico](Sem Link)
