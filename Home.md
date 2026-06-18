@@ -10,6 +10,9 @@
 * [Papeis de Usuários](Papéis-de-Usuários)
 * [Issues](https://github.com/alberthydev/carcara-sentinela/issues)
 
+## Prototipação
+* [Protótipo](https://www.figma.com/design/BzSAFhGuX2vsVSNHR6fajc/Carcar%C3%A1-Sentinela?node-id=166-169&t=01I1l6lBI9RuHtzx-0)
+
 ## Implementação
 * [Commits](https://github.com/alberthydev/carcara-sentinela/commits/main/)
 
