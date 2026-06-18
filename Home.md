@@ -15,4 +15,4 @@
 
 ## Implantação
 * [Guia de Implantação](Sem Link)
-* [Vídeos de demonstração de uso básico](Sem Link)
+* [Vídeos de demonstração de uso básico](https://github.com/alberthydev/carcara-sentinela/wiki/Videos-de-Demonstra%C3%A7%C3%A3o-de-Uso)
