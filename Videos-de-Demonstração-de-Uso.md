@@ -1,17 +1,17 @@
 ## Cadastro e Login de Aluno/Servidor
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/cadastro_aluno_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/a84ef961-d899-48cb-a740-3f7ff513f440
 
 ## Cadastro e Login de Visitante
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/cadastro_visitante_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/22b1f7f2-c398-4578-9f3b-93094d09cd7b
 
 ## Cadastro de Veículos de Aluno/Servidor
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/cadastro_veiculo_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/1e935c95-d3b0-4b88-80a2-72b7fd065f12
 
 ## Cadastro de Visitas de Visitantes
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/cadastro_visita_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/691e2329-fa6b-4b8e-b956-5b33dc8bd1fa
 
 ## Funcionamento da Tela de Segurança
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/seguranca_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/21c873c3-5fc4-4cf8-bad6-d944ea466a1e
 
 ## Funcionamento da Tela de Administrador
-<video src="https://github.com/alberthydev/carcara-sentinela/raw/main/assets/videos_samples/admin_sample.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/6b109b28-4f79-4597-a3e3-70321f8b36eb
