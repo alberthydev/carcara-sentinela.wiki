@@ -1,5 +1,5 @@
 ## Relatório do Projeto
-* [Relatório Final do Projeto](https://github.com/user-attachments/files/29094431/Artigo_Final.docx.pdf)
+* [Relatório Final do Projeto](https://github.com/alberthydev/carcara-sentinela/blob/main/assets/Artigo_Final.docx.pdf)
 
 ## Elicitação de Requisitos
 * [Brainstorm](Brainstorming)
