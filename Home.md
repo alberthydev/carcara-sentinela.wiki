@@ -18,4 +18,4 @@
 
 ## Implantação
 * [Guia de Implantação](https://github.com/alberthydev/carcara-sentinela/wiki/Guia-de-Implanta%C3%A7%C3%A3o-%E2%80%90-Carcar%C3%A1-Sentinela)
-* [Vídeos de demonstração de uso básico](https://github.com/alberthydev/carcara-sentinela/wiki/Videos-de-Demonstra%C3%A7%C3%A3o-de-Uso)
+* [Vídeos de demonstração de uso básico](https://github.com/alberthydev/carcara-sentinela/wiki/Videos-de-Demonstra%C3%A7%C3%A3o-de-Uso-B%C3%A1sico)
