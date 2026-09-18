@@ -37,7 +37,7 @@ As leis que regem como o sistema opera e toma decisões.
 
 * RN15 - Consistência de Dados de Simulação: O módulo de simulação de tráfego de veículos (robô da câmera) deve obrigatoriamente atrelar modelos de veículos existentes apenas às suas respectivas marcas reais e fornecer fallbacks seguros contra campos indefinidos (undefined index), prevenindo falhas de quebra de interface no frontend.
 
-### Usabilidade e Experiência do Usuário (UX/UI)
+## Usabilidade e Experiência do Usuário (UX/UI)
 
 * RN16 - Continuidade Operacional Sem Bloqueio de Interface: Nenhuma ação assíncrona da interface (como processamento de imagens, chamadas de IA ou consultas de relatórios) pode travar a tela principal da guarita. Ações críticas de liberação e monitoramento manual de cancela devem permanecer interativas independentemente do estado do background.
 
@@ -45,7 +45,7 @@ As leis que regem como o sistema opera e toma decisões.
 
 * RN18 - Notificação Reativa por Nível de Severidade: Os alertas gerados na guarita devem ser classificados em três níveis (Informativo, Atenção, Crítico). Avisos Críticos (ex: veículo clonado ou proibido detectado) exigem sinalização sonora/visual persistente que só é interrompida após confirmação manual do guarda em plantão.
 
-### Gestão de Tiers e Limite de Funcionalidades
+## Gestão de Tiers e Limite de Funcionalidades
 
 * RN19 - Soberania das Restrições do Tier Ativo: O sistema deve bloquear a execução de rotas e recursos no backend caso o Tier contratado pela instância/instituição esteja com a cota estourada ou não contemple a funcionalidade solicitada, independentemente do nível de permissão (RBAC) do usuário conectado.
 
@@ -53,7 +53,7 @@ As leis que regem como o sistema opera e toma decisões.
 
 * RN21 - Herança e Retenção de Dados no Downgrade: Em casos de alteração de um Tier superior para um inferior, o sistema não deve apagar os dados históricos gerados por funcionalidades avançadas (como análises preditivas passadas), mas deve bloquear a criação de novos registros e o acesso às telas analíticas exclusivas do Tier superior.
 
-### Visão Computacional Generativa (Câmeras sem LPR Nativo)
+## Visão Computacional Generativa (Câmeras sem LPR Nativo)
 
 * RN22 - Threshold Mínimo de Acurácia de Leitura: O motor de Visão Computacional só pode disparar a consulta e liberação automatizada de passagem se o índice de confiança (confidence score) da leitura dos caracteres da placa atingir no mínimo 85%. Leituras com acurácia inferior devem ser marcadas como suspeitas e direcionadas para validação manual do guarda.
 
@@ -61,7 +61,7 @@ As leis que regem como o sistema opera e toma decisões.
 
 * RN24 - Priorização de Leitura por Região de Interesse (ROI): Para otimizar o processamento computacional, o algoritmo de Visão Computacional deve analisar exclusivamente a Zona de Detecção (ROI) pré-configurada para o enquadramento de cada câmera, ignorando elementos fora da faixa de rolagem do veículo.
 
-### Inteligência Artificial e Análise Avançada de Dados
+## Inteligência Artificial e Análise Avançada de Dados
 
 * RN25 - Anonimização de Dados para Processamento de IA: Todos os dados enviados para APIs ou modelos externos de Inteligência Artificial para fins de análise preditiva ou geração de resumos devem passar por um processo de sanitização prévia, omitindo dados pessoais sensíveis (como CPF, nomes completos e telefones) e mantendo apenas identificadores anônimos e metadados operacionais.
 
