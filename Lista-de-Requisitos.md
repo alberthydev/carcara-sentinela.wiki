@@ -33,6 +33,36 @@ Descrições das ações que o sistema deve realizar
 
 * RF13 - Painel de Controle em Tempo Real: O painel da guarita deve atualizar instantaneamente as estatísticas de vagas, alertas de veículos não autorizados e histórico de passagens recentes sem a necessidade de recarga manual da página.
 
+### Melhorias de Usabilidade e Acessibilidade
+
+* RF14 - Design Responsivo e Modo Escuro/Claro: O sistema deve adaptar a interface do painel da guarita e das telas do usuário para dispositivos móveis e desktops, disponibilizando alternância entre temas (Dark/Light Mode) para facilitar a leitura noturna pelos operadores da portaria.
+
+* RF15 - Interface Simplificada de Liberação Manual: O painel da guarita deve dispor de um botão de ação rápida (1-clique) para liberação emergencial de veículos não identificados, solicitando apenas um motivo rápido e registrando a exceção.
+
+* RF16 - Notificações em Tempo Real aos Usuários: O sistema deve enviar alertas instantâneos (push ou in-app) aos estudantes, servidores e visitantes sobre confirmações de agendamento, entrada/saída do seu veículo ou pendências no cadastro.
+
+### Sistema de Tiers (Divisão de Features)
+
+* RF17 - Gestão de Planos e Tiers: O Administrador deve poder criar, editar e atribuir níveis de acesso/módulos (ex: Gratuito, Padrão, Premium) que limitam ou liberam funcionalidades específicas do sistema.
+
+* RF18 - Controle de Recursos por Tier: O sistema deve bloquear ou liberar dinamicamente rotas e ações no painel de acordo com o Tier da conta/unidade (ex: Tiers básicos acessam apenas registro manual; Tiers avançados acessam IA, Visão Computacional e relatórios avançados).
+
+### Visão Computacional (Generalização para Câmeras Sem LPR)
+
+* RF19 - Captura de Stream e Inferência de Imagem: O sistema deve processar o stream de vídeo (RTSP/WebRTC) de câmeras comuns (sem módulo LPR integrado), capturando frames continuamente para detecção de veículos.
+
+* RF20 - Detecção e Reconhecimento de Placas via IA/OCR: O módulo de visão computacional deve identificar a região da placa na imagem (Object Detection) e extrair os caracteres textuais (OCR) de placas no padrão Mercosul e antigo.
+
+* RF21 - Fallback e Enfileiramento de Captura: Caso a imagem da câmera esteja degradada ou com iluminação desfavorável, o sistema deve salvar o frame para reprocessamento e alertar a guarita para validação humana.
+
+### Análise Inteligente e Insights com IA
+
+* RF22 - Análise Preditiva de Lotação: O módulo de IA deve processar o histórico de passagens e projetar a ocupação estimada de vagas nos próximos horários e dias da semana, exibindo um gráfico preditivo no painel.
+
+* RF23 - Detecção de Anomalias e Padrões Suspeitos: O sistema deve analisar os eventos de tráfego e emitir alertas automáticos ao identificar comportamentos atípicos (ex: veículo utilizando placas com trocas frequentes de horários fora do padrão de alunos/servidores, permanência excessiva no campus).
+
+* RF24 - Geração de Relatórios e Resumos Executivos via IA: O Administrador deve poder solicitar relatórios automatizados gerados por IA, traduzindo métricas complexas de tráfego em resumos em texto sobre o fluxo do campus.
+
 ## Requisitos Não Funcionais (RNF)
 Descrições das qualidades e restrições do sistema.
 
@@ -49,3 +79,13 @@ Descrições das qualidades e restrições do sistema.
 * RNF06 - Controle de Acesso Baseado em Papéis (RBAC): O ecossistema deve implementar rotas protegidas por middlewares no backend e guardas de rotas (beforeEach) no frontend baseadas estritamente no perfil do usuário conectado (Admin, Guarda, Aluno, Servidor, Visitante).
 
 * RNF07 - Tipagem Estrita e Segurança em Tempo de Compilação: O frontend e o backend devem utilizar TypeScript para mitigar erros em tempo de desenvolvimento, garantindo conformidade total de contratos de interfaces em objetos dinâmicos (como os gerados aleatoriamente pelo robô do LPR).
+
+* RNF08 - Desempenho e Latência da Visão Computacional: O processamento da imagem capturada pelas câmeras sem LPR nativo e a conversão OCR devem ocorrer em um tempo total de resposta igual ou inferior a 1,5 segundo para garantir que a liberação da cancela ocorra fluidamente.
+
+* RNF09 - Acurácia do Modelo de Visão Computacional: O modelo de detecção de veículos e OCR deve atingir uma precisão mínima de 92% de acerto (mAP / Accuracy) em condições normais de iluminação e visibilidade.
+
+* RNF10 - Arquitetura de Microsserviços/Módulos Isolados para IA: O módulo de processamento de Visão Computacional e Inferência de IA deve rodar de forma isolada do backend principal (ex: em contêiner dedicado com uso de Python/OpenCV/TensorFlow/PyTorch) para evitar travamentos da API principal durante gargalos de processamento.
+
+* RNF11 - Usabilidade e Acessibilidade (WCAG): A interface frontend deve atender aos critérios de acessibilidade da WCAG 2.1 (nível AA), oferecendo contraste de cores adequado, navegação via teclado e suporte a leitores de tela.
+
+* RNF12 - Escalabilidade Dinâmica dos Tiers: A checagem de limites de Tiers deve utilizar estratégias de caching (ex: Redis) ou middlewares de alta performance para que a validação de permissões não aumente a latência das requisições do sistema.
