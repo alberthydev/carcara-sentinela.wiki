@@ -1,6 +1,3 @@
-# Regras de Negócio (RN)
-As leis que regem como o sistema opera e toma decisões.
-
 ## Autenticação e Gestão de Usuários
 
 * RN01 - Unicidade de Identificação: Não podem existir dois usuários cadastrados com o mesmo CPF no banco de dados do Carcará.
